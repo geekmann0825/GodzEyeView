@@ -5260,5 +5260,20 @@
   "Undock panel": "فصل اللوحة",
   "No longer in feed": "لم يعد في البث",
   "result row|Could not open": "تعذّر الفتح",
-  "Fires {target}": "حرائق · {target}"
+  "Fires {target}": "حرائق · {target}",
+  "Data Center Twin": "التوأم الرقمي لمركز البيانات",
+  "Power & cooling": "الطاقة والتبريد",
+  "Network & cabling": "الشبكة والكابلات",
+  "Halls, gondolas & racks": "القاعات وصفوف الخزائن والخزائن",
+  "Chassis, blades & storage": "الهياكل والشفرات والتخزين",
+  "ESXi, VMs & appliances": "ESXi والأجهزة الافتراضية والأجهزة المخصصة",
+  "Middleware & platforms": "البرمجيات الوسيطة والمنصات",
+  "Apps & frameworks": "التطبيقات وأطر العمل",
+  "FOSS & SaaS": "البرمجيات الحرة وSaaS",
+  "Runs on {count} components": "يعمل على {count} من المكونات",
+  "If it fails: {down} down, {degraded} degraded": "عند العطل: {down} متوقف، {degraded} متدهور",
+  "Failure simulated: {down} down, {degraded} degraded": "تمت محاكاة العطل: {down} متوقف، {degraded} متدهور",
+  "Tap this card to simulate its failure": "انقر على هذه البطاقة لمحاكاة عطلها",
+  "Tap this card again to clear": "انقر على البطاقة مرة أخرى للمسح",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "بنية اصطناعية: {nodes} عقدة عبر {sites} مواقع"
 }

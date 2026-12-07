@@ -35,6 +35,7 @@ import { createApplicationFirePerimeters } from './layers/perimeters.js';
 import { createGnssIntegrityLayer } from '../layers/gnss/index.js';
 import { createApplicationGhostMaps } from './layers/ghostMaps.js';
 import { createApplicationShipwrecks } from './layers/shipwrecks.js';
+import { createApplicationDataCenterTwin } from './layers/dataCenterTwin.js';
 import { createApplicationDroneAirspace } from './layers/droneAirspace.js';
 import { createNewsLayer } from '../layers/news/index.js';
 import { CONTEXT_SHOW_VIEW_EVENT } from '../ui/contextEvents.js';
@@ -248,6 +249,7 @@ export function createApplicationCatalog({
         }),
         ...createOsmOverlayLayers(),
         ...createInfrastructureLayers(localGeoJsonServices),
+        createApplicationDataCenterTwin(),
         createApplicationCables({ source: sources.cables }),
         createApplicationRail({
           surface,

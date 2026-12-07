@@ -5042,5 +5042,20 @@
   "Undock panel": "Открепить панель",
   "No longer in feed": "Больше нет в ленте",
   "result row|Could not open": "Не удалось открыть",
-  "Fires {target}": "Пожары · {target}"
+  "Fires {target}": "Пожары · {target}",
+  "Data Center Twin": "Цифровой двойник ЦОД",
+  "Power & cooling": "Питание и охлаждение",
+  "Network & cabling": "Сеть и кабели",
+  "Halls, gondolas & racks": "Залы, ряды и стойки",
+  "Chassis, blades & storage": "Шасси, блейды и СХД",
+  "ESXi, VMs & appliances": "ESXi, ВМ и аплайнсы",
+  "Middleware & platforms": "Промежуточное ПО и платформы",
+  "Apps & frameworks": "Приложения и фреймворки",
+  "FOSS & SaaS": "Свободное ПО и SaaS",
+  "Runs on {count} components": "Зависит от компонентов: {count}",
+  "If it fails: {down} down, {degraded} degraded": "При отказе: отказ — {down}, деградация — {degraded}",
+  "Failure simulated: {down} down, {degraded} degraded": "Отказ смоделирован: отказ — {down}, деградация — {degraded}",
+  "Tap this card to simulate its failure": "Нажмите на карточку, чтобы смоделировать отказ",
+  "Tap this card again to clear": "Нажмите ещё раз, чтобы сбросить",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "Синтетическая инфраструктура: узлов — {nodes}, площадок — {sites}"
 }

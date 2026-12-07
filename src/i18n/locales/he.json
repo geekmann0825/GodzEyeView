@@ -4933,5 +4933,20 @@
   "Undock panel": "נתק חלונית",
   "No longer in feed": "כבר לא בפיד",
   "result row|Could not open": "לא ניתן לפתוח",
-  "Fires {target}": "שריפות · {target}"
+  "Fires {target}": "שריפות · {target}",
+  "Data Center Twin": "תאום דיגיטלי של מרכז נתונים",
+  "Power & cooling": "חשמל וקירור",
+  "Network & cabling": "רשת וכבילה",
+  "Halls, gondolas & racks": "אולמות, שורות וארונות",
+  "Chassis, blades & storage": "שלדות, להבים ואחסון",
+  "ESXi, VMs & appliances": "ESXi, מכונות וירטואליות ומכשירים",
+  "Middleware & platforms": "תווכה ופלטפורמות",
+  "Apps & frameworks": "אפליקציות ומסגרות",
+  "FOSS & SaaS": "תוכנה חופשית ו-SaaS",
+  "Runs on {count} components": "פועל על {count} רכיבים",
+  "If it fails: {down} down, {degraded} degraded": "אם ייכשל: {down} מושבתים, {degraded} פגועים",
+  "Failure simulated: {down} down, {degraded} degraded": "הודמה תקלה: {down} מושבתים, {degraded} פגועים",
+  "Tap this card to simulate its failure": "הקש על הכרטיס כדי לדמות תקלה",
+  "Tap this card again to clear": "הקש שוב על הכרטיס כדי לנקות",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "סביבה סינתטית: {nodes} צמתים ב-{sites} אתרים"
 }

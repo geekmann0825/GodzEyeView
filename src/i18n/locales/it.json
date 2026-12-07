@@ -4933,5 +4933,20 @@
   "Undock panel": "Sgancia pannello",
   "No longer in feed": "Non più nel feed",
   "result row|Could not open": "Impossibile aprire",
-  "Fires {target}": "Incendi · {target}"
+  "Fires {target}": "Incendi · {target}",
+  "Data Center Twin": "Gemello del data center",
+  "Power & cooling": "Alimentazione e raffreddamento",
+  "Network & cabling": "Rete e cablaggio",
+  "Halls, gondolas & racks": "Sale, gondole e rack",
+  "Chassis, blades & storage": "Chassis, blade e storage",
+  "ESXi, VMs & appliances": "ESXi, VM e appliance",
+  "Middleware & platforms": "Middleware e piattaforme",
+  "Apps & frameworks": "App e framework",
+  "FOSS & SaaS": "Software libero e SaaS",
+  "Runs on {count} components": "Gira su {count} componenti",
+  "If it fails: {down} down, {degraded} degraded": "Se si guasta: {down} fuori servizio, {degraded} degradati",
+  "Failure simulated: {down} down, {degraded} degraded": "Guasto simulato: {down} fuori servizio, {degraded} degradati",
+  "Tap this card to simulate its failure": "Tocca questa scheda per simularne il guasto",
+  "Tap this card again to clear": "Tocca di nuovo questa scheda per annullare",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "Parco sintetico: {nodes} nodi in {sites} siti"
 }

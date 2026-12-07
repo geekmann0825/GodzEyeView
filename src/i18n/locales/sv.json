@@ -4824,5 +4824,20 @@
   "Undock panel": "Lossa panel",
   "No longer in feed": "Inte längre i flödet",
   "result row|Could not open": "Kunde inte öppnas",
-  "Fires {target}": "Bränder · {target}"
+  "Fires {target}": "Bränder · {target}",
+  "Data Center Twin": "Datacenter-tvilling",
+  "Power & cooling": "Kraft & kyla",
+  "Network & cabling": "Nätverk & kablage",
+  "Halls, gondolas & racks": "Hallar, gondoler & rack",
+  "Chassis, blades & storage": "Chassin, bladservrar & lagring",
+  "ESXi, VMs & appliances": "ESXi, VM:ar & appliances",
+  "Middleware & platforms": "Middleware & plattformar",
+  "Apps & frameworks": "Appar & ramverk",
+  "FOSS & SaaS": "Fri programvara & SaaS",
+  "Runs on {count} components": "Körs på {count} komponenter",
+  "If it fails: {down} down, {degraded} degraded": "Om den fallerar: {down} nere, {degraded} försämrade",
+  "Failure simulated: {down} down, {degraded} degraded": "Fel simulerat: {down} nere, {degraded} försämrade",
+  "Tap this card to simulate its failure": "Tryck på kortet för att simulera ett fel",
+  "Tap this card again to clear": "Tryck på kortet igen för att rensa",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "Syntetisk miljö: {nodes} noder på {sites} platser"
 }

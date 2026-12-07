@@ -64,6 +64,7 @@ export const LAYER_PROTOCOL_CODES = Object.freeze({
   'military-installations': 'BASES',
   'military-awareness': 'CTX',
   'local-datacenters': 'DC',
+  'datacenter-twin': 'TWIN',
   'local-dams': 'DAMS',
   'osm-places': 'OSM',
   'recent-imagery': 'SATIMG',

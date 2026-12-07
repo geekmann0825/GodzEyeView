@@ -6,4 +6,6 @@
 export const LOCAL_ONLY_LAYER_METADATA = Object.freeze([
   Object.freeze({ id: 'local-adsb', disposition: 'local-only' }),
   Object.freeze({ id: 'osm-places', disposition: 'local-only' }),
+  // A generated estate: nothing in it belongs in a share link yet.
+  Object.freeze({ id: 'datacenter-twin', disposition: 'local-only' }),
 ]);

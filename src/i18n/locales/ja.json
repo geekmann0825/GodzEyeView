@@ -4715,5 +4715,20 @@
   "Undock panel": "パネルを切り離す",
   "No longer in feed": "フィードにありません",
   "result row|Could not open": "開けませんでした",
-  "Fires {target}": "火災 · {target}"
+  "Fires {target}": "火災 · {target}",
+  "Data Center Twin": "データセンターツイン",
+  "Power & cooling": "電源・冷却",
+  "Network & cabling": "ネットワーク・配線",
+  "Halls, gondolas & racks": "ホール・ラック列・ラック",
+  "Chassis, blades & storage": "シャーシ・ブレード・ストレージ",
+  "ESXi, VMs & appliances": "ESXi・VM・アプライアンス",
+  "Middleware & platforms": "ミドルウェア・プラットフォーム",
+  "Apps & frameworks": "アプリ・フレームワーク",
+  "FOSS & SaaS": "OSS・SaaS",
+  "Runs on {count} components": "{count} 個のコンポーネント上で稼働",
+  "If it fails: {down} down, {degraded} degraded": "故障時: 停止 {down}、縮退 {degraded}",
+  "Failure simulated: {down} down, {degraded} degraded": "故障をシミュレート: 停止 {down}、縮退 {degraded}",
+  "Tap this card to simulate its failure": "このカードをタップすると故障をシミュレートします",
+  "Tap this card again to clear": "もう一度タップすると解除します",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "合成環境: {sites} 拠点に {nodes} ノード"
 }

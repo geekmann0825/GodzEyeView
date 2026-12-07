@@ -146,6 +146,7 @@ const PANEL_GROUPS = [
       'military-installations',
       'drone-airspace',
       'local-datacenters',
+      'datacenter-twin',
       'telegeography-submarine-cables',
       'local-dams',
       'sea-marks',

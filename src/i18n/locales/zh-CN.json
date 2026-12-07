@@ -4715,5 +4715,20 @@
   "Undock panel": "取消停靠面板",
   "No longer in feed": "已不在数据流中",
   "result row|Could not open": "无法打开",
-  "Fires {target}": "火情 · {target}"
+  "Fires {target}": "火情 · {target}",
+  "Data Center Twin": "数据中心孪生",
+  "Power & cooling": "供电与冷却",
+  "Network & cabling": "网络与布线",
+  "Halls, gondolas & racks": "机房、机柜列与机柜",
+  "Chassis, blades & storage": "机箱、刀片与存储",
+  "ESXi, VMs & appliances": "ESXi、虚拟机与设备",
+  "Middleware & platforms": "中间件与运行环境",
+  "Apps & frameworks": "应用与框架",
+  "FOSS & SaaS": "开源软件与 SaaS",
+  "Runs on {count} components": "依赖 {count} 个组件",
+  "If it fails: {down} down, {degraded} degraded": "若故障：{down} 个停机，{degraded} 个降级",
+  "Failure simulated: {down} down, {degraded} degraded": "已模拟故障：{down} 个停机，{degraded} 个降级",
+  "Tap this card to simulate its failure": "点按此卡片即可模拟故障",
+  "Tap this card again to clear": "再次点按此卡片即可清除",
+  "Synthetic estate: {nodes} nodes across {sites} sites": "合成环境：{sites} 个站点共 {nodes} 个节点"
 }
